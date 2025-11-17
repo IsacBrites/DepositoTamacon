@@ -1,0 +1,80 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+*.env
+*.env.*
+!**/.env.example
+
+# Distribution / packaging
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+
+# Tooling caches (Python)
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Pyenv / direnv
+.python-version
+.direnv/
+
+# Databases / local state
+*.db
+*.sqlite3
+*.pid
+
+# IDE / Editor folders
+.vscode/
+.idea/
+# Editor swap files
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+logs/
+tmp/
+temp/
+
+# Frontend / Node artifacts
+node_modules/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.eslintcache
+# Framework-specific (adicione conforme usar)
+.next/
+out/
+.vite/
+.parcel-cache/
+.turbo/
+
+# Coverage (genérica)
+coverage/
+coverage.xml
+
+# OS metadata
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini

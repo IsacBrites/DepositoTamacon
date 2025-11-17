@@ -1,0 +1,7 @@
+.git
+node_modules
+dist
+*.log
+bun.lockb
+README.md
+.env.local
